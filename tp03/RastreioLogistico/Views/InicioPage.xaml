@@ -1,0 +1,89 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:viewmodels="clr-namespace:RastreioLogistico.ViewModels"
+    x:Class="RastreioLogistico.Views.InicioPage"
+    Title="Rastreamento"
+    BackgroundColor="#F4F6FA">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="25"
+            VerticalOptions="Center">
+
+            <VerticalStackLayout Spacing="10">
+                <Label
+                    Text="RASTREIO LOGÍSTICO"
+                    FontSize="14"
+                    FontAttributes="Bold"
+                    TextColor="#2563EB"
+                    HorizontalOptions="Center"/>
+
+                <Label
+                    Text="Onde está sua encomenda?"
+                    FontSize="27"
+                    FontAttributes="Bold"
+                    TextColor="#172554"
+                    HorizontalTextAlignment="Center"/>
+
+                <Label
+                    Text="Acompanhe seu pacote de maneira simples e rápida."
+                    FontSize="14"
+                    TextColor="#64748B"
+                    HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+
+            <Border
+                BackgroundColor="White"
+                Stroke="#E2E8F0"
+                StrokeShape="RoundRectangle 18"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="18">
+
+                    <Label
+                        Text="Código de rastreamento"
+                        FontAttributes="Bold"
+                        TextColor="#334155"/>
+
+                    <Entry
+                        Placeholder="Ex: BR123456789"
+                        Text="{Binding CodigoRastreamento}"
+                        ClearButtonVisibility="WhileEditing"
+                        BackgroundColor="#F8FAFC"
+                        TextColor="#172554"
+                        PlaceholderColor="#94A3B8"/>
+
+                    <Button
+                        Text="Consultar pacote"
+                        Command="{Binding ConsultarCommand}"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        CornerRadius="12"
+                        HeightRequest="52"
+                        FontAttributes="Bold"/>
+
+                    <ActivityIndicator
+                        IsRunning="{Binding EstaCarregando}"
+                        IsVisible="{Binding EstaCarregando}"
+                        Color="#2563EB"/>
+
+                    <Label
+                        Text="{Binding MensagemErro}"
+                        TextColor="#DC2626"
+                        FontSize="13"
+                        HorizontalTextAlignment="Center"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Label
+                Text="Consulte seus pacotes em qualquer lugar."
+                FontSize="12"
+                TextColor="#94A3B8"
+                HorizontalTextAlignment="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
