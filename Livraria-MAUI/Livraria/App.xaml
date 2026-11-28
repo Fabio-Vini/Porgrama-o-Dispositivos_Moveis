@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Livraria.App">
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <Color x:Key="Fundo">#E6E9EC</Color>
+            <Color x:Key="Papel">#FCFCFB</Color>
+            <Color x:Key="Tinta">#1D2126</Color>
+            <Color x:Key="Suave">#5A636C</Color>
+            <Color x:Key="Linha">#C5CCD3</Color>
+            <Color x:Key="Acento">#1B5560</Color>
+            <Color x:Key="Erro">#A1261C</Color>
+
+            <Style x:Key="Primario" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource Acento}" />
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="CornerRadius" Value="2" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="HeightRequest" Value="46" />
+            </Style>
+
+            <Style x:Key="Secundario" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="TextColor" Value="{StaticResource Tinta}" />
+                <Setter Property="BorderColor" Value="{StaticResource Tinta}" />
+                <Setter Property="BorderWidth" Value="1" />
+                <Setter Property="CornerRadius" Value="2" />
+                <Setter Property="HeightRequest" Value="46" />
+            </Style>
+
+            <Style x:Key="Perigo" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="TextColor" Value="{StaticResource Erro}" />
+                <Setter Property="BorderColor" Value="{StaticResource Erro}" />
+                <Setter Property="BorderWidth" Value="1" />
+                <Setter Property="CornerRadius" Value="2" />
+                <Setter Property="HeightRequest" Value="46" />
+            </Style>
+
+            <Style x:Key="Rotulo" TargetType="Label">
+                <Setter Property="TextColor" Value="{StaticResource Tinta}" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="14" />
+            </Style>
+
+            <Style TargetType="Entry">
+                <Setter Property="TextColor" Value="{StaticResource Tinta}" />
+                <Setter Property="PlaceholderColor" Value="{StaticResource Suave}" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
